@@ -12,7 +12,7 @@ def intAdd(x):
 
 def intMul(x):
     def _go(y):
-        return _i32(x * y)
+        return _i32(int(float(x) * float(y)))
 
     return _go
 
